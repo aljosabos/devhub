@@ -1,18 +1,26 @@
 # Current Feature
 
-<!-- Feature name and short description -->
+## Dashboard UI Phase 1
 
-## Status 
+<!-- Dashboard UI layout with shadcn/ui initialization -->
 
-<!-- Not Started  | In Progress | Completed -->
+## Status
+
+In Progress
 
 ## Goals
 
-<!-- Goals and requirements -->
+- ShadCN UI initialization and components
+- ShadCN component installation
+- Dashboard route at /dashboard
+- Main dashboard layout and any global styles
+- Dark mode by default
+- Top bar with search and new item button (display only)
+- Placeholder for sidebar and main area. Just add an h2 with "Sidebar" and "Main" for now.
 
-## Notes 
+## Notes
 
-<!-- Any extra notes -->
+Refer to @context/screenshots/dashboard-ui-main.png for visual reference.
 
 ## History
 
@@ -20,3 +28,4 @@
   - **Next.js version**: 16.2.6 (with React 19)
   - **TypeScript**: Enabled with strict mode
   - **Tailwind CSS**: v4 with PostCSS configuration
+  - **15 May 2026**: Dashboard UI Phase 1 - In Progress
