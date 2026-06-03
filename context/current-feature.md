@@ -2,26 +2,19 @@
 
 ## Status
 
-**In Progress** — Dashboard UI Phase 3
-
 ## Goals
 
-Implement the main content area of the dashboard with:
-
-- 4 stats cards at the top: number of items, collections, favorite items, favorite collections
-- Recent collections section
-- Pinned items section
-- 10 recent items section
-
-## Notes
-
-Reference files:
-- Screenshot: @context/screenshots/dashboard-ui-main.png
-- Mock data: @src/lib/mock-data.ts
-- Phase 1 spec: @context/features/dashboard-phase-1-spec.md
-- Phase 2 spec: @context/features/dashboard-phase-2-spec.md
-
 ## History
+
+  - **3 Jun 2026**: Dashboard UI Phase 3 completed. Features implemented:
+  - 4 stats cards (Items, Collections, Favorite Items, Favorite Collections)
+  - Pinned Items section with Pin icon indicator
+  - Recent Collections section sorted by creation date
+  - Recent Items section (up to 10 items) sorted by creation date
+  - Refactored into modular components: Dashboard, DashboardHeader, DashboardContent, StatsCards, PinnedItems, RecentCollections, RecentItems, ItemCard
+  - Added Card shadcn/ui component
+  - Updated theme with purple/blue primary color and improved dark mode colors
+  - Cards have equal height with flex layout
 
   - **3 Jun 2026**: Dashboard UI Phase 2 completed. Features implemented:
   - Collapsible desktop sidebar (click "D" logo or menu icon to toggle)
