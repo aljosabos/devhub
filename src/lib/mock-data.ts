@@ -2,6 +2,7 @@ export const currentUser = {
   id: 'user-1',
   email: 'developer@example.com',
   name: 'Alex Developer',
+  avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Alex',
   isPro: false,
 };
 
@@ -16,9 +17,9 @@ export const itemTypes = [
 ];
 
 export const collections = [
-  { id: 'col-1', name: 'React Patterns', description: 'Reusable React patterns', isFavorite: true },
-  { id: 'col-2', name: 'Context Files', description: 'Claude context files', isFavorite: false },
-  { id: 'col-3', name: 'Python Utils', description: 'Python utility functions', isFavorite: true },
+  { id: 'col-1', name: 'React Patterns', description: 'Reusable React patterns', isFavorite: true, createdAt: '2026-05-10T10:00:00Z' },
+  { id: 'col-2', name: 'Context Files', description: 'Claude context files', isFavorite: false, createdAt: '2026-05-12T14:30:00Z' },
+  { id: 'col-3', name: 'Python Utils', description: 'Python utility functions', isFavorite: true, createdAt: '2026-05-14T09:15:00Z' },
 ];
 
 export const tags = [

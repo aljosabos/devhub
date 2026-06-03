@@ -1,31 +1,34 @@
 # Current Feature
 
-## Dashboard UI Phase 1
-
-<!-- Dashboard UI layout with shadcn/ui initialization -->
-
 ## Status
-
-In Progress
 
 ## Goals
 
-- ShadCN UI initialization and components
-- ShadCN component installation
-- Dashboard route at /dashboard
-- Main dashboard layout and any global styles
-- Dark mode by default
-- Top bar with search and new item button (display only)
-- Placeholder for sidebar and main area. Just add an h2 with "Sidebar" and "Main" for now.
-
 ## Notes
 
-Refer to @context/screenshots/dashboard-ui-main.png for visual reference.
-
 ## History
+
+  - **3 Jun 2026**: Dashboard UI Phase 2 completed. Features implemented:
+  - Collapsible desktop sidebar (click "D" logo or menu icon to toggle)
+  - Item types navigation (Snippet, Prompt, Note, Command, File, Image, URL) with links to /items/[type]
+  - Collections section with collapsible header
+  - Recent collections section below Collections
+  - Favorites shown with star icon on collections
+  - User avatar with name and email at bottom
+  - Mobile drawer accessible via menu button
+  - Uppercase styling for TYPES, COLLECTIONS, RECENT headers
+  - Added Sheet and Avatar shadcn/ui components
+
+  - **15 May 2026**: Dashboard UI Phase 1 completed. Setup includes:
+  - shadcn/ui initialization with components.json
+  - Button and Input components
+  - next-themes for dark mode
+  - Dashboard route at /dashboard
+  - Main layout with sidebar, top bar (search + new item button)
+  - Dark mode enabled by default
+  - Placeholders for sidebar and main area
 
   - **11 May 2026**: Initial Next.js project setup completed using Create Next App. Setup includes:
   - **Next.js version**: 16.2.6 (with React 19)
   - **TypeScript**: Enabled with strict mode
   - **Tailwind CSS**: v4 with PostCSS configuration
-  - **15 May 2026**: Dashboard UI Phase 1 - In Progress
