@@ -2,9 +2,24 @@
 
 ## Status
 
+**In Progress** — Dashboard UI Phase 3
+
 ## Goals
 
+Implement the main content area of the dashboard with:
+
+- 4 stats cards at the top: number of items, collections, favorite items, favorite collections
+- Recent collections section
+- Pinned items section
+- 10 recent items section
+
 ## Notes
+
+Reference files:
+- Screenshot: @context/screenshots/dashboard-ui-main.png
+- Mock data: @src/lib/mock-data.ts
+- Phase 1 spec: @context/features/dashboard-phase-1-spec.md
+- Phase 2 spec: @context/features/dashboard-phase-2-spec.md
 
 ## History
 

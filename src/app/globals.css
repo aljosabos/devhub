@@ -7,8 +7,8 @@
   --color-card-foreground: 0 0% 3.9%;
   --color-popover: 0 0% 100%;
   --color-popover-foreground: 0 0% 3.9%;
-  --color-primary: 0 0% 9%;
-  --color-primary-foreground: 0 0% 98%;
+  --color-primary: 250 70% 55%;
+  --color-primary-foreground: 0 0% 100%;
   --color-secondary: 0 0% 96.1%;
   --color-secondary-foreground: 0 0% 9%;
   --color-muted: 0 0% 96.1%;
@@ -19,7 +19,7 @@
   --color-destructive-foreground: 0 0% 98%;
   --color-border: 0 0% 89.8%;
   --color-input: 0 0% 89.8%;
-  --color-ring: 0 0% 3.9%;
+  --color-ring: 250 70% 55%;
   --color-chart-1: 12 76% 61%;
   --color-chart-2: 173 58% 39%;
   --color-chart-3: 197 37% 24%;
@@ -29,25 +29,25 @@
 }
 
 .dark {
-  --color-background: 0 0% 3.9%;
-  --color-foreground: 0 0% 98%;
-  --color-card: 0 0% 3.9%;
-  --color-card-foreground: 0 0% 98%;
-  --color-popover: 0 0% 3.9%;
-  --color-popover-foreground: 0 0% 98%;
-  --color-primary: 0 0% 98%;
-  --color-primary-foreground: 0 0% 9%;
-  --color-secondary: 0 0% 14.9%;
-  --color-secondary-foreground: 0 0% 98%;
-  --color-muted: 0 0% 14.9%;
-  --color-muted-foreground: 0 0% 63.9%;
-  --color-accent: 0 0% 14.9%;
-  --color-accent-foreground: 0 0% 98%;
+  --color-background: 224 71% 4%;
+  --color-foreground: 210 40% 98%;
+  --color-card: 224 71% 4%;
+  --color-card-foreground: 210 40% 98%;
+  --color-popover: 224 71% 4%;
+  --color-popover-foreground: 210 40% 98%;
+  --color-primary: 250 70% 55%;
+  --color-primary-foreground: 0 0% 100%;
+  --color-secondary: 215 25% 27%;
+  --color-secondary-foreground: 210 40% 98%;
+  --color-muted: 215 25% 27%;
+  --color-muted-foreground: 217 10% 65%;
+  --color-accent: 215 25% 27%;
+  --color-accent-foreground: 210 40% 98%;
   --color-destructive: 0 62.8% 30.6%;
   --color-destructive-foreground: 0 0% 98%;
-  --color-border: 0 0% 14.9%;
-  --color-input: 0 0% 14.9%;
-  --color-ring: 0 0% 83.1%;
+  --color-border: 215 25% 27%;
+  --color-input: 215 25% 27%;
+  --color-ring: 250 70% 55%;
   --color-chart-1: 220 70% 50%;
   --color-chart-2: 160 60% 45%;
   --color-chart-3: 30 80% 55%;
