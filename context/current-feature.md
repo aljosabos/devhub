@@ -6,6 +6,18 @@
 
 ## History
 
+  - **4 Jun 2026**: Neon PostgreSQL + Prisma 7 Setup completed. Features implemented:
+  - Prisma 7.8.0 with @prisma/adapter-pg for PostgreSQL
+  - Initial database schema with NextAuth models (Account, Session, VerificationToken)
+  - Devhub models: User, Item, ItemType, Collection, Tag, ItemTag
+  - Proper indexes and cascade deletes on all relations
+  - Initial migration created and applied to Neon dev branch
+  - Seed script with 7 system ItemTypes (Snippet, Prompt, Note, Command, File, Image, URL)
+  - DATABASE_URL configured for Neon development branch
+  - Prisma client singleton in src/lib/prisma.ts
+  - Database commands added to package.json (db:generate, db:migrate:dev, db:migrate:deploy, db:seed, db:studio)
+  - Build passes successfully
+
   - **3 Jun 2026**: Dashboard UI Phase 3 completed. Features implemented:
   - 4 stats cards (Items, Collections, Favorite Items, Favorite Collections)
   - Pinned Items section with Pin icon indicator
